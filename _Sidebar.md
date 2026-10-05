@@ -1,4 +1,4 @@
-## LiteModelProcess 使用手册
+## LiteModelProcess·AI 使用手册
 
 **入门**
 
